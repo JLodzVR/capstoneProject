@@ -1,0 +1,30 @@
+
+
+===== 2025-09-13 17:54:34 =====
+Raw Input: {"announcement_id":0,"recorded_by":1,"attendance":[]}
+Error: {"success":false,"message":"Missing or invalid announcement_id or attendance data.","timestamp":"2025-09-13 17:54:34"}
+===== END =====
+
+
+===== 2025-09-13 17:54:40 =====
+Raw Input: {"announcement_id":0,"recorded_by":1,"attendance":[]}
+Error: {"success":false,"message":"Missing or invalid announcement_id or attendance data.","timestamp":"2025-09-13 17:54:40"}
+===== END =====
+
+
+===== 2025-09-13 17:55:25 =====
+Raw Input: {"announcement_id":0,"recorded_by":1,"attendance":[]}
+Error: {"success":false,"message":"Missing or invalid announcement_id or attendance data.","timestamp":"2025-09-13 17:55:25"}
+===== END =====
+
+
+===== 2025-09-13 21:12:41 =====
+Raw Input: {"announcement_id":0,"recorded_by":1,"attendance":[{"user_id":30,"status":"present","time_in":"8:00 AM"},{"user_id":31,"status":"absent","time_in":null},{"user_id":32,"status":"present","time_in":"8:00 AM"},{"user_id":33,"status":"absent","time_in":null}]}
+Error: {"success":false,"message":"Missing or invalid announcement_id or attendance data.","timestamp":"2025-09-13 21:12:41"}
+===== END =====
+
+
+===== 2025-09-13 23:37:56 =====
+Raw Input: {"announcement_id":0,"recorded_by":1,"attendance":[{"user_id":30,"status":"present","time_in":"5:37 AM"},{"user_id":31,"status":"present","time_in":"5:37 AM"},{"user_id":32,"status":"present","time_in":"5:37 AM"},{"user_id":33,"status":"present","time_in":"5:37 AM"}]}
+Error: {"success":false,"message":"Missing or invalid announcement_id or attendance data.","timestamp":"2025-09-13 23:37:56"}
+===== END =====

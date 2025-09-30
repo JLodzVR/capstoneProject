@@ -1,0 +1,6 @@
+
+
+===== 2025-05-08 04:31:47 =====
+Raw Input: {"announcement_id":86,"present_member_ids":[11,12,13,14,15,16,17,18,19,20,21]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":86,"present_count":11,"saved_members":[11,12,13,14,15,16,17,18,19,20,21]}
+===== END =====

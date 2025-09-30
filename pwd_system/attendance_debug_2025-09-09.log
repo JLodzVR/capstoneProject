@@ -1,0 +1,38 @@
+
+
+===== 2025-09-09 14:54:09 =====
+Raw Input: {"announcement_id":108,"recorded_by":1,"attendance":[{"user_id":36,"status":"absent"},{"user_id":50,"status":"absent"},{"user_id":51,"status":"absent"},{"user_id":65,"status":"absent"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":108,"count":4}
+===== END =====
+
+
+===== 2025-09-09 14:56:34 =====
+Raw Input: {"announcement_id":115,"recorded_by":1,"attendance":[{"user_id":36,"status":"present"},{"user_id":50,"status":"present"},{"user_id":51,"status":"present"},{"user_id":65,"status":"late"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":115,"count":4}
+===== END =====
+
+
+===== 2025-09-09 15:02:11 =====
+Raw Input: {"announcement_id":115,"recorded_by":1,"attendance":[{"user_id":36,"status":"present"},{"user_id":50,"status":"present"},{"user_id":51,"status":"present"},{"user_id":65,"status":"late"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":115,"count":4}
+===== END =====
+
+
+===== 2025-09-09 15:14:22 =====
+Raw Input: {"announcement_id":116,"recorded_by":1,"attendance":[{"user_id":36,"status":"late"},{"user_id":50,"status":"present"},{"user_id":51,"status":"present"},{"user_id":65,"status":"late"}]}
+Inserted: announcement_id=116, user_id=36, status=late, attended_at=2025-09-09 15:14:22, recorded_by=1
+Inserted: announcement_id=116, user_id=50, status=present, attended_at=2025-09-09 15:14:22, recorded_by=1
+Inserted: announcement_id=116, user_id=51, status=present, attended_at=2025-09-09 15:14:22, recorded_by=1
+Inserted: announcement_id=116, user_id=65, status=late, attended_at=2025-09-09 15:14:22, recorded_by=1
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":116,"count":4}
+===== END =====
+
+
+===== 2025-09-09 15:44:36 =====
+Raw Input: {"announcement_id":117,"recorded_by":1,"attendance":[{"user_id":36,"status":"late"},{"user_id":50,"status":"present"},{"user_id":51,"status":"present"},{"user_id":65,"status":"absent"}]}
+Inserted: announcement_id=117, user_id=36, last_name=Gores, first_name=Paul, middle_name=Arthur, barangay_name=Pangoloan, status=late, attended_at=2025-09-09 15:44:36, recorded_by=1
+Inserted: announcement_id=117, user_id=50, last_name=Resuello, first_name=Eric, middle_name=Adona, barangay_name=Pangoloan, status=present, attended_at=2025-09-09 15:44:36, recorded_by=1
+Inserted: announcement_id=117, user_id=51, last_name=John, first_name=kian, middle_name=sanchez, barangay_name=Pangoloan, status=present, attended_at=2025-09-09 15:44:36, recorded_by=1
+Inserted: announcement_id=117, user_id=65, last_name=Caruso, first_name=Carlo, middle_name=Manez, barangay_name=Pangoloan, status=absent, attended_at=2025-09-09 15:44:36, recorded_by=1
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":117,"count":4}
+===== END =====

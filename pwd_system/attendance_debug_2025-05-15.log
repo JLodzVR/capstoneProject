@@ -1,0 +1,12 @@
+
+
+===== 2025-05-15 06:30:51 =====
+Raw Input: {"announcement_id":93,"present_member_ids":[11,12,13,14,15,16,18]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":93,"present_count":7,"saved_members":[11,12,13,14,15,16,18]}
+===== END =====
+
+
+===== 2025-05-15 10:50:08 =====
+Raw Input: {"announcement_id":94,"present_member_ids":[11,12,13,14,15,16,19,18,17,27]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":94,"present_count":10,"saved_members":[11,12,13,14,15,16,19,18,17,27]}
+===== END =====

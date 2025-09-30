@@ -1,0 +1,10 @@
+
+
+Starting archive process...
+Connecting to DB...
+Received data: Array
+(
+    [user_id] => 19
+)
+
+Success: {"status":"success","message":"User archived successfully","user_id":19}

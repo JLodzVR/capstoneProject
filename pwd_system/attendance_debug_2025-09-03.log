@@ -1,0 +1,6 @@
+
+
+===== 2025-09-03 15:11:03 =====
+Raw Input: {"announcement_id":112,"recorded_by":1,"attendance":[{"user_id":36,"status":"present"},{"user_id":50,"status":"late"},{"user_id":51,"status":"present"},{"user_id":65,"status":"present"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":112,"count":4}
+===== END =====

@@ -1,0 +1,13 @@
+Array
+(
+    [profile_picture] => Array
+        (
+            [name] => 541003130_1228346139337936_6658714837577361581_n (1).jpg
+            [full_path] => 541003130_1228346139337936_6658714837577361581_n (1).jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\phpE6A4.tmp
+            [error] => 0
+            [size] => 221806
+        )
+
+)

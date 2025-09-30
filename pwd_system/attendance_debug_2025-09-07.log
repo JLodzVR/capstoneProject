@@ -1,0 +1,12 @@
+
+
+===== 2025-09-07 05:11:21 =====
+Raw Input: {"announcement_id":113,"recorded_by":1,"attendance":[{"user_id":36,"status":"late"},{"user_id":50,"status":"absent"},{"user_id":51,"status":"late"},{"user_id":65,"status":"present"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":113,"count":4}
+===== END =====
+
+
+===== 2025-09-07 05:19:29 =====
+Raw Input: {"announcement_id":114,"recorded_by":1,"attendance":[{"user_id":36,"status":"absent"},{"user_id":50,"status":"present"},{"user_id":51,"status":"present"},{"user_id":65,"status":"present"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":114,"count":4}
+===== END =====

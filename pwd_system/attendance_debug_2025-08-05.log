@@ -1,0 +1,30 @@
+
+
+===== 2025-08-05 09:43:50 =====
+Raw Input: {"announcement_id":103,"recorded_by":1,"attendance":[{"user_id":36,"status":"late"},{"user_id":46,"status":"absent"},{"user_id":50,"status":"late"},{"user_id":51,"status":"present"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":103,"count":4}
+===== END =====
+
+
+===== 2025-08-05 09:46:25 =====
+Raw Input: {"announcement_id":102,"recorded_by":1,"attendance":[{"user_id":48,"status":"present"},{"user_id":49,"status":"present"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":102,"count":2}
+===== END =====
+
+
+===== 2025-08-05 11:14:59 =====
+Raw Input: {"announcement_id":101,"recorded_by":1,"attendance":[{"user_id":36,"status":"late"},{"user_id":50,"status":"absent"},{"user_id":51,"status":"late"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":101,"count":3}
+===== END =====
+
+
+===== 2025-08-05 11:16:09 =====
+Raw Input: {"announcement_id":104,"recorded_by":1,"attendance":[{"user_id":49,"status":"absent"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":104,"count":1}
+===== END =====
+
+
+===== 2025-08-05 15:47:32 =====
+Raw Input: {"announcement_id":106,"recorded_by":1,"attendance":[{"user_id":36,"status":"present"},{"user_id":50,"status":"absent"},{"user_id":51,"status":"late"}]}
+Success: {"success":true,"message":"Attendance saved successfully","announcement_id":106,"count":3}
+===== END =====
